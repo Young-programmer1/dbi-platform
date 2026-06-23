@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBI - Danindia Business Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h1>🏢 DBI</h1>
+                <p>Danindia Business Intelligence</p>
+                <p style="font-size: 12px; margin-top: 4px;">Smart Business Management</p>
+            </div>
+
+            <!-- Login Form -->
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="loginUsername" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="loginPassword" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                    🔐 Login to Your Business
+                </button>
+                <p class="text-center mt-2">
+                    Don't have an account? 
+                    <a href="#" id="showRegister" style="color: var(--primary);">Register your business</a>
+                </p>
+            </form>
+
+            <!-- Register Form (Hidden by default) -->
+            <form id="registerForm" style="display: none;">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="regFullName" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Business Name</label>
+                    <input type="text" id="regBusinessName" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="regEmail" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="regUsername" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="regPassword" class="form-control" required minlength="6">
+                </div>
+                <button type="submit" class="btn btn-primary">
+                    🚀 Start Your Free Account
+                </button>
+                <p class="text-center mt-2">
+                    Already have an account? 
+                    <a href="#" id="showLogin" style="color: var(--primary);">Login</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
